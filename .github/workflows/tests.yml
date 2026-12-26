@@ -16,5 +16,5 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - run: pip install pandas==2.2.2 numpy==1.26.4 scikit-learn==1.5.1 mlxtend==0.23.1 pyarrow==17.0.0 joblib==1.4.2 pytest==8.3.2
+      - run: pip install pandas==2.2.2 numpy==1.26.4 scikit-learn==1.5.1 mlxtend==0.23.1 pyarrow==23.0.1 joblib==1.4.2 pytest==9.0.3
       - run: pytest
